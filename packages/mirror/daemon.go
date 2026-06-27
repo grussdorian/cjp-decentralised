@@ -242,6 +242,12 @@ func (d *Daemon) poll() {
 	}
 	log.Printf("Verified %d/%d signatures (threshold: %d)", validCount, len(d.ts.Signers), d.ts.Threshold)
 
+	if !isFreshEnough(latest, d.cfg.MaxAge) {
+		age := time.Since(time.Unix(latest.Timestamp, 0)).Round(time.Minute)
+		log.Printf("latest.json is %s old (MaxAge: %s) — refusing stale update", age, d.cfg.MaxAge)
+		return
+	}
+
 	d.stateMu.RLock()
 	prevCID := d.state.PinnedCID
 	prevVer := d.state.PinnedVer
@@ -401,7 +407,7 @@ func (d *Daemon) sendHeartbeat(latest *Latest) {
 	if sk == "" {
 		return
 	}
-	if err := broadcastHeartbeat(d.pool, sk, d.peerID, latest.CID, d.cfg.Country, d.cfg.MirrorURL, d.cfg.MirrorRelayURL, latest.Version); err != nil {
+	if err := broadcastHeartbeat(d.pool, sk, d.peerID, latest.CID, d.cfg.Country, d.cfg.MirrorURL, d.cfg.MirrorRelayURL, latest.Version, d.cfg.HeartbeatPoWDifficulty); err != nil {
 		log.Printf("heartbeat: %v", err)
 	} else {
 		log.Println("Heartbeat sent to Nostr")
