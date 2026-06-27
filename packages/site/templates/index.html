@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{canonical_og_block}}
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="{{base}}css/style.css" integrity="{{sri_css}}">
+</head>
+<body>
+
+<!-- Top scrolling ticker (decorative, English) -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Filed under: General Disgruntlement</span>
+    <span>Sponsored by no one. Funded by nothing.</span>
+    <span>HQ: Wherever the wifi works</span>
+    <span>No servers. No owners.</span>
+    <span>Now accepting rants, retweets, and resentment</span>
+    <span>Mirrored across hundreds of nodes</span>
+    <span>Party Launch · Volume 1, Edition 1</span>
+    <span>Censorship-resistant edition</span>
+    <span>You cannot squash a movement</span>
+    <span>Filed under: General Disgruntlement</span>
+    <span>Sponsored by no one. Funded by nothing.</span>
+    <span>HQ: Wherever the wifi works</span>
+    <span>No servers. No owners.</span>
+    <span>Now accepting rants, retweets, and resentment</span>
+    <span>Mirrored across hundreds of nodes</span>
+    <span>Party Launch · Volume 1, Edition 1</span>
+    <span>Censorship-resistant edition</span>
+    <span>You cannot squash a movement</span>
+  </div>
+</div>
+
+<nav>
+  <a class="brand" href="index.html" aria-label="{{party_name}}">
+    <img class="brand-logo" src="{{base}}img/pwa-icon.svg" alt="" aria-hidden="true">
+    <span class="brand-text">
+      <span class="brand-name">COCKROACH<br>JANATA PARTY</span>
+      <span class="brand-dev">कॉकरोच जनता पार्टी</span>
+      <span class="brand-est">Est. 2026</span>
+    </span>
+  </a>
+  <ul>
+    <li><a href="index.html#vision">{{nav_vision}}</a></li>
+    <li><a href="index.html#manifesto">{{nav_manifesto}}</a></li>
+    <li><a href="index.html#eligibility">{{nav_eligibility}}</a></li>
+    <li><a href="demand.html">{{nav_demand}}</a></li>
+    <li><a href="{{base}}mirror.html">{{nav_mirror}}</a></li>
+  </ul>
+  <a class="nav-join" href="join.html" data-join-open>{{nav_join}}</a>
+  <div class="langs">
+    {{lang_switcher}}
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <span class="cjp-watermark" aria-hidden="true">CJP</span>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <span class="hero-kicker"><span class="dot"></span> Censorship-resistant · Live</span>
+      <h1 class="hero-title">Voice of<br>the<br><span class="hl-accent">Lazy</span> &amp;<br><span class="hl-italic">Unemployed.</span></h1>
+      <p class="hero-sub">{{sub_html}}</p>
+      <div class="hero-ctas">
+        <a class="btn btn--primary" href="join.html" data-join-open>{{cta_join}} →</a>
+        <a class="btn btn--blood" href="demand.html">{{cta_demand}} →</a>
+        <a class="btn-text" href="#manifesto">{{read_manifesto}}</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">5</div><div class="stat-label">{{stat_demands}}</div></div>
+        <div><div class="stat-num">0</div><div class="stat-label">{{stat_donors}}</div></div>
+        <div><div class="stat-num">1M+</div><div class="stat-label">{{stat_members}}</div></div>
+        <div><div class="stat-num">8.41L+</div><div class="stat-label">{{stat_petitions}}</div></div>
+        <div><div class="stat-num">0</div><div class="stat-label">{{stat_servers}}</div></div>
+        <div><div class="stat-num">∞</div><div class="stat-label">{{stat_mirrors}}</div></div>
+      </div>
+    </div>
+    <aside class="hero-poster" aria-label="Chalo Dilli protest poster">
+      <div class="pp-top">Chalo Dilli · 20 June 2026</div>
+      <img class="pp-img" src="{{base}}img/chalo-dilli-poster-v2.jpg" alt="Chalo Dilli — 20 June 2026, Jantar Mantar, 1 PM" loading="lazy">
+      <div class="pp-bottom">
+        <div class="pp-tag">#ChaloDelhI · 20 June · Jantar Mantar</div>
+        <div class="pp-quote">“7 cities spoke.<br>Now Delhi listens.”</div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<!-- Marquee — right after the hero/stats (decorative, English) -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>You Cannot Squash A Movement</span>
+    <span>Together We Survive</span>
+    <span>Stronger Together</span>
+    <span>Unity · Resilience · Progress</span>
+    <span>You Cannot Squash A Movement</span>
+    <span>Together We Survive</span>
+    <span>Stronger Together</span>
+    <span>Unity · Resilience · Progress</span>
+  </div>
+</div>
+
+<main>
+  <!-- Vision -->
+  <section class="section" id="vision">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Chapter One</span>
+        <h2 class="section-title">Our Movement's <span class="hl-italic">Vision.</span></h2>
+        <p>{{vision_lead}}</p>
+        <div class="callout">
+          <span class="tag-mini">Our Mission</span>
+          <p style="margin:0">{{mission_text}}</p>
+        </div>
+      </div>
+      <figure class="vision-art">
+        <img src="{{base}}img/img-2.webp" alt="CJP official artwork" loading="lazy">
+        <figcaption><span>CJP Official Artwork</span><span>Est. 2026</span></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<!-- Manifesto (dark) -->
+<section class="demands section" id="manifesto">
+  <div class="demands-inner">
+    <span class="eyebrow">The Five Demands</span>
+    <h2 class="demands-title">The Manifesto.</h2>
+    <p class="demands-sub">{{manifesto_sub}}</p>
+    <ol class="manifesto-list">
+      <li><p>{{point1_html}}</p></li>
+      <li><p>{{point2_html}}</p></li>
+      <li><p>{{point3_html}}</p></li>
+      <li><p>{{point4_html}}</p></li>
+      <li><p>{{point5_html}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<main>
+  <!-- Eligibility -->
+  <section class="section" id="eligibility">
+    <div class="section-head">
+      <span class="eyebrow">Membership</span>
+      <h2 class="section-title">Are you eligible<br>to <span class="hl-italic">join?</span></h2>
+      <p class="sub">{{elig_sub}}</p>
+    </div>
+    <ul class="req-list">
+      <li class="req">
+        <span class="req-meta">REQ / 01</span>
+        <div class="req-body"><div class="req-title">{{req1_title}}</div><div class="req-desc">{{req1_desc}}</div></div>
+        <span class="req-check">✓</span>
+      </li>
+      <li class="req">
+        <span class="req-meta">REQ / 02</span>
+        <div class="req-body"><div class="req-title">{{req2_title}}</div><div class="req-desc">{{req2_desc}}</div></div>
+        <span class="req-check">✓</span>
+      </li>
+      <li class="req">
+        <span class="req-meta">REQ / 03</span>
+        <div class="req-body"><div class="req-title">{{req3_title}}</div><div class="req-desc">{{req3_desc}}</div></div>
+        <span class="req-check">✓</span>
+      </li>
+      <li class="req">
+        <span class="req-meta">REQ / 04</span>
+        <div class="req-body"><div class="req-title">{{req4_title}}</div><div class="req-desc">{{req4_desc}}</div></div>
+        <span class="req-check">✓</span>
+      </li>
+    </ul>
+    <div class="elig-cta">
+      <a class="btn btn--primary" href="join.html" data-join-open>{{elig_cta}} →</a>
+      <p class="elig-note">{{elig_note}}</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div>
+      <a class="footer-brand-link" href="{{base}}index.html">
+        <img src="{{base}}img/pwa-icon.svg" alt="" aria-hidden="true" width="38" height="38">
+        <span class="footer-brand-name">COCKROACH<br>JANATA PARTY<span class="footer-brand-dev">कॉकरोच जनता पार्टी</span></span>
+      </a>
+      <p class="footer-tagline">A political party for the lazy, the unemployed, and the chronically correct. Headquartered wherever the wifi works.</p>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-head">The Party</div>
+      <ul>
+        <li><a href="{{base}}index.html#vision">Vision</a></li>
+        <li><a href="{{base}}index.html#manifesto">Manifesto</a></li>
+        <li><a href="{{base}}demand.html">Petitions</a></li>
+        <li><a href="#">Founder</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-head">Get Involved</div>
+      <ul>
+        <li><a href="{{base}}index.html#eligibility">Eligibility</a></li>
+        <li><a href="{{base}}join.html">Join the party</a></li>
+        <li><a href="#">Volunteer</a></li>
+        <li><a href="#">Press releases</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-head">CJP Handles</div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="footer-bar-inner">
+      <span>© 2026 Cockroach Janata Party · All rants reserved.</span>
+      <span class="footer-bar-satire-cell">
+        <span class="footer-satire">⚠ A work of satire</span>
+      </span>
+      <span class="footer-bar-gh">
+        <a href="https://github.com/grussdorian/cjp-decentralised" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:.35em;color:var(--saffron-2)"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>This site is open source.</a>
+      </span>
+      <span><a href="#">Privacy</a> · <a href="#">Press</a> · <a href="#">Contact</a></span>
+    </div>
+    <div class="footer-bar-badge">
+      <span id="cjp-verify-badge" class="cjp-badge cjp-badge--pending"></span>
+    </div>
+  </div>
+</footer>
+<script>
+  // Graceful in-page scrolling. Intercept an anchor click only when the target
+  // section actually exists on THIS page — that keeps you on the current page
+  // (and therefore the current language) instead of following a relative href
+  // that some servers resolve against the wrong directory.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="#"]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    var id = href.slice(href.indexOf('#') + 1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return; // section not on this page — let the link navigate normally
+    e.preventDefault();
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    history.replaceState(null, '', '#' + id);
+  });
+</script>
+<script type="module" src="{{base}}js/verify.js" integrity="{{sri_verify_js}}" crossorigin="anonymous"></script>
+</body>
+</html>
